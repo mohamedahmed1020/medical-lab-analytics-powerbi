@@ -1,1 +1,0 @@
-# medical-lab-analytics-powerbi
