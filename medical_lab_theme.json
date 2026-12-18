@@ -1,0 +1,79 @@
+{
+  "name": "Medical Laboratory Clinical Theme",
+  "dataColors": [
+    "#0B4F6C",
+    "#1B9AAA",
+    "#2A9D8F",
+    "#E9C46A",
+    "#F4A261",
+    "#E76F51",
+    "#457B9D",
+    "#64748B"
+  ],
+  "background": "#F0F6F9",
+  "foreground": "#1E293B",
+  "tableAccent": "#0B4F6C",
+  "good": "#059669",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#CBD5E1"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#0B4F6C"
+              }
+            },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F0F6F9"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#E2EDF2"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
